@@ -1,0 +1,8 @@
+{"data":[{"name":"client1","lista":[2,2]},{"name":"client2","lista":[2,2,3]},5]}|{"lista":[2,2,3],"name":"client2"}
+{"data":[{"name":"client1","lista":[2,2]},{"name":"client2","lista":[2,2,3]},4]}|{"lista":[2,2],"name":"client1"}
+{"data":[{"name":"client1","lista":[1,2,2,2,2,2]},{"name":"client2","lista":[2,3,5,6,7]},5]}|{"lista":[1,2,2,2,2,2],"name":"client1"}
+{"data":[{"name":"client1","lista":[1,2,2,2,2,2]},{"name":"client2","lista":[2,3,5,6,7]},4]}|{"lista":[2,3,5,6,7],"name":"client2"}
+{"data":[{"name":"client1","lista":[1]},{"name":"client2","lista":[1]},4]}|{"lista":[1],"name":"client2"}
+{"data":[{"name":"client1","lista":[1]},{"name":"client2","lista":[1]},5]}|{"lista":[1],"name":"client2"}
+{"data":[{"name":"client1","lista":[]},{"name":"client2","lista":[]},5]}|{"lista":[],"name":"client2"}
+{"data":[{"name":"client1","lista":[]},{"name":"client2","lista":[]},4]}|{"lista":[],"name":"client2"}
